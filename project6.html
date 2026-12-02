@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 6: Palmer Penguins Data Exploration - Kate Richards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Project 6: Data Exploration &amp; Visualization</h1>
+        <p class="subtitle">Morphological Analysis of the Palmer Penguins Dataset</p>
+        <a href="index.html" class="back-btn">&larr; Back to About Me</a>
+    </header>
+
+    <main>
+        <section>
+            <h2>Inquiry Question</h2>
+            <p>
+                <strong>How do morphological traits—specifically body mass and flipper length—differ across penguin species, and is there a positive correlation between body mass and flipper length within each species?</strong>
+            </p>
+        </section>
+
+        <section>
+            <h2>Dataset &amp; Methodology</h2>
+            <p>
+                Using <code>pandas</code>, <code>seaborn</code>, and <code>matplotlib</code> in Google Colab, I inspected 344 records across 7 variables (species, island, bill dimensions, flipper length, body mass, and sex), removed missing entries with <code>df.dropna()</code>, and created comparative box plots and scatter plots.
+            </p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Species</th>
+                        <th>Median Body Mass</th>
+                        <th>Key Morphological Finding</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Gentoo</td><td>~5,000 g</td><td>Significantly heavier with the longest flippers overall</td></tr>
+                    <tr><td>Chinstrap</td><td>~3,700 g</td><td>Similar mass to Adelie, but noticeably longer flippers</td></tr>
+                    <tr><td>Adelie</td><td>~3,700 g</td><td>Compact build with shorter flippers</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Seaborn Visualization Code</h2>
+            <pre><code>sns.scatterplot(
+    data=df,
+    x="flipper_length_mm",
+    y="body_mass_g",
+    hue="species",
+    style="species",
+    palette="Dark2"
+)</code></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kate Richards &bull; <a href="index.html">Return to Home</a></p>
+    </footer>
+
+</body>
+</html>
