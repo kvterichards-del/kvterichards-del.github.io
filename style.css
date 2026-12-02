@@ -1,29 +1,190 @@
-/* Add your CSS rules below. */
+/* Kate Richards */
+/* CS 110 - Project 9: Portfolio Stylesheet */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background-color: #f4f7f4;
-  color: #154733;
-  max-width: 800px;
-  margin: 40px auto;
-  padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #2c3e50;
+    background-color: #f4f7f6;
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 30px 20px;
+    position: relative;
 }
 
-h1 {
-  color: #154733;
+body:before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.1;
+    z-index: -1;
 }
 
-h2 {
-  color: #007030;
+header {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    margin-bottom: 24px;
+    border-top: 5px solid #1b4d3e;
 }
 
-img {
-  display: block;
-  margin: 20px 0;
-  border: 3px solid #fee123;
-  border-radius: 8px;
+.profile-img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #1b4d3e;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 2.1rem;
+    color: #1b4d3e;
+    margin-bottom: 4px;
+}
+
+.subtitle {
+    font-size: 1.05rem;
+    color: #5a6c7d;
+    margin-bottom: 14px;
+}
+
+header hr {
+    border: 0;
+    height: 1px;
+    background: #dce4e8;
+    margin: 14px auto;
+    width: 80%;
+}
+
+.contact-info {
+    font-size: 0.95rem;
 }
 
 a {
-  color: #007030;
-  font-weight: bold;
+    color: #1b4d3e;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #2e8b57;
+    text-decoration: underline;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #1b4d3e;
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.back-btn:hover {
+    background-color: #2e8b57;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: #1b4d3e;
+    font-size: 1.45rem;
+    border-bottom: 2px solid #e1ece8;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+}
+
+h3 {
+    color: #34495e;
+    font-size: 1.1rem;
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    margin-left: 22px;
+    margin-top: 6px;
+}
+
+li {
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.skill-group {
+    flex: 1;
+    min-width: 250px;
+}
+
+pre {
+    background-color: #f0f4f3;
+    border-left: 4px solid #1b4d3e;
+    padding: 14px;
+    overflow-x: auto;
+    border-radius: 6px;
+    font-size: 0.88rem;
+    margin: 12px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+}
+
+th, td {
+    border: 1px solid #dce4e8;
+    padding: 10px 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #1b4d3e;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fbfa;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    font-size: 0.9rem;
+    color: #5a6c7d;
 }
