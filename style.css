@@ -1,0 +1,29 @@
+/* Add your CSS rules below. */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7f4;
+  color: #154733;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #154733;
+}
+
+h2 {
+  color: #007030;
+}
+
+img {
+  display: block;
+  margin: 20px 0;
+  border: 3px solid #fee123;
+  border-radius: 8px;
+}
+
+a {
+  color: #007030;
+  font-weight: bold;
+}
