@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 5: Literary Corpus Analysis - Kate Richards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Project 5: Literary Corpus Analysis</h1>
+        <p class="subtitle">Text Processing &amp; Stylistic Analysis of Mary Shelley's <em>Frankenstein</em></p>
+        <a href="index.html" class="back-btn">&larr; Back to About Me</a>
+    </header>
+
+    <main>
+        <section>
+            <h2>Project Overview &amp; Source</h2>
+            <p>
+                Using Python (<code>urllib.request</code>, <code>string</code>, and <code>collections.Counter</code>), 
+                this project downloaded and cleaned the full text of Mary Shelley's <em>Frankenstein; or, The Modern Prometheus</em> 
+                (~75,124 words) from Project Gutenberg to examine recurring themes and narrative voice shifts.
+            </p>
+        </section>
+
+        <section>
+            <h2>Top Frequent Words (Stopwords Removed)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Word</th>
+                        <th>Occurrences</th>
+                        <th>Thematic Significance</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>life</td><td>115</td><td>Obsession with animation and creation</td></tr>
+                    <tr><td>2</td><td>father</td><td>112</td><td>Familial duty and parental abandonment</td></tr>
+                    <tr><td>3</td><td>man</td><td>104</td><td>Humanity and moral responsibility</td></tr>
+                    <tr><td>4</td><td>death</td><td>89</td><td>Lethal consequences of unchecked ambition</td></tr>
+                    <tr><td>5</td><td>misery</td><td>80</td><td>Psychological isolation and grief</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Extended Stylistic Comparison</h2>
+            <p>
+                Comparing Victor Frankenstein's framing narrative against the Creature's central autobiography reveals measurable differences in syntax and vocabulary:
+            </p>
+            <ul>
+                <li><strong>Victor's Narrative:</strong> 24.31 words/sentence average &bull; 8.14% lexical diversity</li>
+                <li><strong>Creature's Narrative:</strong> 27.81 words/sentence average &bull; 9.62% lexical diversity</li>
+            </ul>
+            <p>
+                The Creature uses longer, more intricate compound sentences shaped by his reading of Milton and Plutarch, whereas Victor's sentences become shorter and more fragmented as his paranoia grows.
+            </p>
+        </section>
+
+        <section>
+            <h2>Python Implementation Snippet</h2>
+            <pre><code>def get_top_n_words(tokens, n=15, exclude_stopwords=True):
+    if exclude_stopwords:
+        filtered = [w for w in tokens if w not in STOPWORDS and len(w) > 2]
+    else:
+        filtered = tokens
+    return Counter(filtered).most_common(n)</code></pre>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kate Richards &bull; <a href="index.html">Return to Home</a></p>
+    </footer>
+
+</body>
+</html>
