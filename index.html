@@ -1,19 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Me</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <h1>Welcome to My First Webpage!</h1>
-    <h2>About Me</h2>
-    <img src="sample-image.jpg" alt="University of Oregon Duck mascot" width="300" />
-    <ul>
-      <li>I like coding</li>
-      <li>I like learning HTML</li>
-    </ul>
-    <a href="https://www.google.com/">Visit Google</a>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kate Richards - Personal Resume &amp; Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <img src="profile.jpg" alt="Profile photo of Kate Richards" class="profile-img">
+        <h1>Kate Richards</h1>
+        <p class="subtitle">Computer Science Student &bull; University of Oregon</p>
+        <hr>
+        <p class="contact-info">
+            Email: <a href="mailto:krichards@uoregon.edu" title="Send an email to Kate Richards">krichards@uoregon.edu</a> |
+            Phone: <a href="tel:+15551234567" title="Call Kate Richards">(555) 123-4567</a> |
+            GitHub: <a href="https://github.com" target="_blank" title="Visit Kate Richards' GitHub Profile">github.com/katerichards</a>
+        </p>
+    </header>
+
+    <main>
+        <!-- Personal Information Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am an undergraduate student at the University of Oregon exploring computer science, 
+                data analysis, and web development. I enjoy building clean, accessible web pages and 
+                using Python to analyze literature and real-world datasets.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>Education</h2>
+            <h3>University of Oregon &mdash; Eugene, OR</h3>
+            <p>
+                <strong>Bachelor of Science in Computer Science (Expected 2028)</strong><br>
+                Relevant Coursework: CS 110 Fluency with Information Technology, Python Programming, 
+                Natural Language Processing, Data Visualization, and Web Foundations (HTML5 &amp; CSS3).
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-group">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>Semantic HTML5 &amp; External CSS3 Styling</li>
+                        <li>Python Programming (Pandas, Seaborn, spaCy)</li>
+                        <li>Data Cleaning &amp; Statistical Visualization</li>
+                        <li>Google Colab, VS Code, &amp; GitHub Pages</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Analytical Problem Solving &amp; Computational Thinking</li>
+                        <li>Clear Technical Writing &amp; Documentation</li>
+                        <li>Time Management &amp; Adaptability</li>
+                        <li>Collaborative Teamwork</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Projects Section (3 Projects Linked as HTML Pages) -->
+        <section id="projects">
+            <h2>Selected CS 110 Course Projects</h2>
+            <p>Click any project below to view the full HTML showcase, code methodology, and findings:</p>
+            <ol class="project-list">
+                <li>
+                    <strong><a href="project5.html">Project 5: Literary Corpus Analysis (Python &rarr; HTML)</a></strong><br>
+                    Processed Mary Shelley's <em>Frankenstein</em> using Python to compute top 15 word frequencies 
+                    and compare sentence length and lexical diversity between Victor and the Creature.
+                </li>
+                <li>
+                    <strong><a href="project6.html">Project 6: Palmer Penguins Data Exploration (Colab &rarr; HTML)</a></strong><br>
+                    Cleaned morphological datasets and analyzed body mass and flipper length distributions 
+                    across penguin species using Pandas and Seaborn.
+                </li>
+                <li>
+                    <strong><a href="project8.html">Project 8: Semantic Web Resume &amp; Portfolio (HTML/CSS)</a></strong><br>
+                    Designed and styled an accessible, responsive personal webpage using semantic HTML5 
+                    elements and external CSS3 stylesheets.
+                </li>
+            </ol>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 Kate Richards. Built with Semantic HTML5 &amp; CSS3 for CS 110 Project 9.</p>
+    </footer>
+
+</body>
 </html>
